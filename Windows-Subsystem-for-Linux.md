@@ -22,6 +22,8 @@ This makes the default browser in Windows, the default browser in WSL.
 
     export BROWSER="powershell.exe /C start"
 
+(If your WSL distro has [wslutilities](https://github.com/wslutilities/wslu) installed, then you can also register wslview to update the default browser, eg `wslview -r`).
+
 ## Maintenance
 
 ### Shrinking Disk Space
