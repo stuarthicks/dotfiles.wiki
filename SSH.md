@@ -11,7 +11,7 @@ In `~/.ssh/config`:
 
 ## Windows (WSL)
 
-Download [npiperelay](https://github.com/jstarks/npiperelay) and socat. Example shell config:
+Make sure you disable the Windows "OpenSSH Authentication Agent" service, as it will conflict with npiperelay. Then download [npiperelay](https://github.com/jstarks/npiperelay) and socat. Example shell config:
 
     export SSH_AUTH_SOCK="$HOME/.ssh/agent.sock"
     if ! ss -a | grep -q "$SSH_AUTH_SOCK"; then
