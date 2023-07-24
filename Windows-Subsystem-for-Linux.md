@@ -24,6 +24,10 @@ This makes the default browser in Windows, the default browser in WSL.
 
 (If your WSL distro has [wslutilities](https://github.com/wslutilities/wslu) installed, then you can also register wslview to update the default browser, eg `wslview -r`).
 
+## wsl-sudo
+
+https://github.com/Chronial/wsl-sudo
+
 ## Maintenance
 
 ### Shrinking Disk Space
